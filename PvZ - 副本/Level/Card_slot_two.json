@@ -1,0 +1,40 @@
+{
+    "transfrom":[
+        {
+            "Card_slot": "",
+            "transfrom_x": 95,
+            "transfrom_y": -92,
+            "Card_Button":[[95, 16], [145, 16], [145, 86], [95, 86]]
+        },
+        {
+            "Card_slot": "",
+            "transfrom_x": 154,
+            "transfrom_y": -92,
+            "Card_Button":[[154, 16], [204, 16], [204, 86], [154, 86]]
+        },
+        {
+            "Card_slot": "",
+            "transfrom_x": 213,
+            "transfrom_y": -92,
+            "Card_Button":[[213, 16], [263, 16], [263, 86], [213, 86]]
+        },
+        {
+            "Card_slot": "",
+            "transfrom_x": 272,
+            "transfrom_y": -92,
+            "Card_Button":[[272, 16], [322, 16], [322, 86], [272, 86]]
+        },
+        {
+            "Card_slot": "",
+            "transfrom_x": 331,
+            "transfrom_y": -92,
+            "Card_Button":[[331, 16], [381, 16], [381, 86], [331, 86]]
+        },
+        {
+            "Card_slot": "",
+            "transfrom_x": 390,
+            "transfrom_y": -92,
+            "Card_Button":[[390, 16], [440, 16], [440, 86], [390, 86]]
+        }
+    ]
+}

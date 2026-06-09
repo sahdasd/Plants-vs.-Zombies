@@ -1,0 +1,32 @@
+{
+    "Peashooter":{
+        "Sun_Cost":100,
+        "Health":100,
+        "Attack_Power":10,
+        "Image_Address":"images/Plants/Peashooter/00075.png",
+        "Image_Size": [80, 80],
+        "Animations":[
+            {
+                "Animation":"Standby",
+                "start":1,
+                "end":49,
+                "address":"images/Plants/Peashooter/"
+            }
+        ]
+    },
+    "SunFlower":{
+        "Sun_Cost":50,
+        "Health":100,
+        "Attack_Power":0,
+        "Image_Address":"images/Plants/Sunflower/00023.png",
+        "Image_Size": [80, 80],
+        "Animations":[
+            {
+                "Animation":"Standby",
+                "start":1,
+                "end":25,
+                "address":"images/Plants/Sunflower/"
+            }
+        ]
+    }
+}

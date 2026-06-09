@@ -1,0 +1,64 @@
+{
+    "transfrom":[
+        {
+            "Card_slot": "",
+            "transfrom_x": 90,
+            "transfrom_y": -92,
+            "Card_Button":[[90, 16], [140, 16], [140, 86], [90, 86]]
+        },
+        {
+            "Card_slot": "",
+            "transfrom_x": 145,
+            "transfrom_y": -92,
+            "Card_Button":[[145, 16], [195, 16], [195, 86], [145, 86]]
+        },
+        {
+            "Card_slot": "",
+            "transfrom_x": 200,
+            "transfrom_y": -92,
+            "Card_Button":[[200, 16], [250, 16], [250, 86], [200, 86]]
+        },
+        {
+            "Card_slot": "",
+            "transfrom_x": 255,
+            "transfrom_y": -92,
+            "Card_Button":[[255, 16], [305, 16], [305, 86], [255, 86]]
+        },
+        {
+            "Card_slot": "",
+            "transfrom_x": 310,
+            "transfrom_y": -92,
+            "Card_Button":[[310, 16], [360, 16], [360, 86], [310, 86]]
+        },
+        {
+            "Card_slot": "",
+            "transfrom_x": 365,
+            "transfrom_y": -92,
+            "Card_Button":[[365, 16], [415, 16], [415, 86], [365, 86]]
+        },
+        {
+            "Card_slot": "",
+            "transfrom_x": 420,
+            "transfrom_y": -92,
+            "Card_Button":[[420, 16], [470, 16], [470, 86], [420, 86]]
+        },
+        {
+            "Card_slot": "",
+            "transfrom_x": 475,
+            "transfrom_y": -92,
+            "Card_Button":[[475, 16], [525, 16], [525, 86], [475, 86]]
+        },
+        {
+            "Card_slot": "",
+            "transfrom_x": 530,
+            "transfrom_y": -92,
+            "Card_Button":[[530, 16], [580, 16], [580, 86], [530, 86]]
+        },
+        {
+            "Card_slot": "",
+            "transfrom_x": 585,
+            "transfrom_y": -92,
+            "Card_Button":[[585, 16], [635, 16], [635, 86], [585, 86]]
+        }
+    ]
+}
